@@ -23,4 +23,12 @@
 **Examples**
 
 * [Parabolic trough](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Parabolic-trough)
+* [ASTRI heliostat field](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/ASTRI-heliostat-field)
+* [Cavity receiver](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Cavity-receiver)
+* [Compound parabolic concentrator](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Compound-parabolic-concentrator)
+* [Fractal volumetric receiver](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Fractal-volumetric-receiver)
+* [Cylindrical receiver optimization](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Cylindrical-receiver-optimization)
+
+
+
 
