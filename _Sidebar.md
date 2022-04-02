@@ -10,3 +10,11 @@
 * [Installing prerequisite software](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Installing-prerequisite-software)
 * [User Interface (UI)](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/The-User-Interface)
 * [A first example setup](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/A-first-example-setup)
+
+**Functionalities**
+
+* [Ray voxel traversal](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Ray-voxel-traversal)
+* [Point analysis](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Point-analysis)
+* [Line analysis](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Line-analysis)
+* [Cylindrical receiver optimization](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Cylindrical-receiver-optimization)
+* [Vector flux calculation](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Vector-flux-calculation)
