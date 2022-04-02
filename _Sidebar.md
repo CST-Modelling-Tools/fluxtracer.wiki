@@ -18,3 +18,9 @@
 * [Line analysis](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Line-analysis)
 * [Cylindrical receiver optimization](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Cylindrical-receiver-optimization)
 * [Vector flux calculation](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Vector-flux-calculation)
+
+
+**Examples**
+
+* [Parabolic trough](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Parabolic-trough)
+
