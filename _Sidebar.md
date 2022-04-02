@@ -2,7 +2,8 @@
 
 * [Home](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/)
 
-**Development**
+**FluxTracer Development**
+* [Development](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/development)
 
 **Getting started**
 
