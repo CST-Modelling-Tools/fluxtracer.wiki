@@ -46,30 +46,17 @@ where r is the distance from the focal point, ϕ is the deviation angle from the
 
 ![image](https://user-images.githubusercontent.com/37624824/161379951-4be1487b-1aed-421b-9cfe-d3351b339010.png)
 
+The above equation can be particularized for a given length of the cross-section of the parabolic trough reflector and a given focal length. To compare with FluxTracer, the parabolic trough geometry was particularized for a length of the cross-section of the parabolic trough reflector of 8 m and a focal length of 6.045 m. Figure 5 shows the comparison between the results obtained by FluxTracer and the analytical solution. As Figure 5 shows this approximation is indeed very accurate.
 
+![image](https://user-images.githubusercontent.com/37624824/161380151-63800247-3ae7-4652-b14b-887f33351901.png)
 
-A preliminary validation of the results above was performed by comparing the result against the exact analytical solution. Thirty four years ago, Prof. Carlos Gomez-Camacho  derived the equations of the cross-sections of the minimum convex receiver tube that will intersect all sun rays reflected by an ideal parabolic trough if the sunshape were a pillbox of a given half-angle θs [2]. He identified four different equations, which apply to four different cases determined by the relative position of the focal length of the parabolic trough with respect to the plane of the input aperture of the parabolic trough reflector. For purpose of this comparison, only one parabolic trough configuration has been analyzed. This configuration correspond to a parabolic trough whose focal line is above the the level of input aperture of the parabolic trough reflector, which is the case for the trough we are using in this example. According to the analysis of Prof. Gomez-Camacho, for this configuration, the optimal receiver shape in polar coordinates is given by:
+Figure 5: Preliminary validation of FluxTracer. (a) analytically calculated boundaries of the cross-section of the minimum convex receiver geometry to intercept all rays reflected from a parabolic trough of 8 meters input aperture cross-section and a focal length of 6.045 m assuming a pillbox sunshape of 4.65 mrad half-angle. (b) Cross-section of the density distribution in three-dimensional space of the point cloud resulting from FluxTracer’s line analysis of the same parabolic trough.
 
-$$
-r = \frac{ 2f \sin (\theta_s) }{  1 - \cos [\phi \pm (\pi/2 - \theta_s)] }\,,  \tag{1}
-$$
+To estimate the accuracy of the FluxTracer predictions against the analytical solution, we consider the mean percentage error (MPE),
 
-where $r$ is the distance from the focal point, $ \phi $ is the deviation angle from  the horizontal line passing from the focal point, defined in the range $[\phi_l,2\pi-\phi_l]$, where $\phi_l$ is the root of the following equation
-$$
-\frac{ 2f }{ 1-\cos( \phi_l ) }\sin(\phi_l)=W/2\,,\quad  0 \leq  \phi_l \leq \pi/2\,. \tag{2}
-$$
-The above equation can be particularized for a given length of the cross-section of the parabolic trough reflector and a given focal length. To compare with FluxTracer, the parabolic trough geometry was particularized for a length of the cross-section of the parabolic trough reflector of 8 m and a focal length of 6.045 m. Figure 5 shows the comparison between the results obtained by FluxTracer and the analytical solution. As Figure 5 shows this approximation is indeed very accurate.
+![image](https://user-images.githubusercontent.com/37624824/161380167-d8d6d40d-c128-4019-99fc-c71b225701b0.png)
 
-
-
-Figure 5: Preliminary validation of FluxTracer. (a) analytically calculated boundaries of the cross-section of the minimum convex receiver geometry to intercept all rays reflected from a parabolic trough of 8 meters input aperture cross-section and a focal length of 6.045 m assuming a pillbox sunshape of 4.65 mrad half-angle. (b) Cross-section of the density distribution in three-dimensional space of the point cloud resulting from FluxTracer’s line analysis of the same parabolic trough.
-
-
-To estimate the accuracy of the FluxTracer predictions against the analytical solution, we consider the  mean percentage error (MPE), 
-$$
-MPE=\frac{1}{N}\sum_{k=1}^{N} \bigg( \frac{X^{anal}_{k}-X^{est}_{k}}{X^{anal}_{k}} \bigg)\times 100 \% \,,   \tag{3}
-$$
-are employed to quantify their differences, where  upperscript $(\,.\,)^{anal}$ refers to the analytical predictions, upperscript $(\,.\,)^{est}$ refers to the estimated ones, while $N$ is the sample size, set to be equal to the total number of the outermost voxels, as shown in Figure 5. As expected, the errors are marginal, yielding a value for the  mean percentage error  less than $1 \%$.  
+are employed to quantify their differences, where ![image](https://user-images.githubusercontent.com/37624824/161380182-baad120d-5797-48ef-b751-061731ba1ab2.png) refers to the analytical predictions, ![image](https://user-images.githubusercontent.com/37624824/161380190-ecc7ff56-2f21-4e0f-8ea7-338f95789c5f.png) refers to the estimated ones, while N is the sample size, set to be equal to the total number of the outermost voxels, as shown in Figure 5. As expected, the errors are marginal, yielding a value for the mean percentage error less than 1%.
 
 
 
