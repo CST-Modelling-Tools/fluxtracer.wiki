@@ -6,11 +6,11 @@ In this analysis, FluxTracer computes the density distribution of radiant energy
 
 To carry out the radiant density analysis, the user should specify the following information:
 
-The size and location of the three-dimensional region of interest. In the current implementation, this is a cuboid with sides aligned to the global coordinate system of the solar concentrator being analyzed. The position and dimensions of the cuboid are defined by the minimum (xmin,  ymin, zmin) and maximum (xmax,ymax, zmax) coordinates of its corners.
+* The size and location of the three-dimensional region of interest. In the current implementation, this is a cuboid with sides aligned to the global coordinate system of the solar concentrator being analyzed. The position and dimensions of the cuboid are defined by the minimum (xmin,  ymin, zmin) and maximum (xmax,ymax, zmax) coordinates of its corners.
 
-The number of subdivisions (nx,  ny, nz) for the region of interest in each of the three directions parallel to the axes of coordinates.
+* The number of subdivisions (nx,  ny, nz) for the region of interest in each of the three directions parallel to the axes of coordinates.
 
-The set of MCRT rays to be processed by FluxTracer.
+* The set of MCRT rays to be processed by FluxTracer.
 
 The first two items determine how the region of interest is defined and voxelized. Obviously, there must be a proportionality between the number of voxels defined within the region of interest (i.e., the voxel resolution) and the number of rays being processed. There are also obvious trade-offs between the size of the region of interest, the voxel resolution, and the number of rays.
 
