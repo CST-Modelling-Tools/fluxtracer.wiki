@@ -7,6 +7,7 @@ As mentioned in the introduction, for testing the cylinder analysis functionalit
 Note: Please request all the relevant files mentioned in this tutorial from k.milidonis@cyi.ac.cy
 
 ![image](https://user-images.githubusercontent.com/37624824/161911834-a636b2b9-b9a1-449c-a5d2-0bab17bb379e.png)
+
 Figure 1. Top view of the ASTRI heliostat field colored by annual optical efficiency
 
 Figure 2 illustrates the overall workflow that we will follow. For this example, the computing workflow contains the following steps:
@@ -17,6 +18,7 @@ Figure 2 illustrates the overall workflow that we will follow. For this example,
 * Post-processing of the FluxTracer results using Paraview
 
 ![image](https://user-images.githubusercontent.com/37624824/161911902-ae137f4a-495a-4f78-b995-6e1feeec7685.png)
+
 Figure 2. Simulation workflow
 
 The following sections describe all the steps in detail.
@@ -27,6 +29,7 @@ Prior to the ray tracing calculations, for minimizing the number of ray-tracing 
 For the present example, the computation grid adopted for the ASTRI annual simulations in the current study is shown in Figure 3 and corresponds to an angular resolution of 15.6 degrees, thus 50 simulation points are considered. The bubble size in Figure 3 corresponds to the weight used, while the coloring represents the declination angle.
 
 ![image](https://user-images.githubusercontent.com/37624824/161912175-5fcb7ad5-3920-499d-a098-c3eac77d525f.png)
+
 Figure 3. Schematic of annual sun path adopted for the ASTRI simulations
 
 # MONTE CARLO RAY TRACING RUNS (TONATIUH)
