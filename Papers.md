@@ -1,4 +1,4 @@
-Below you can find the most relevant articles related to FluxTracer. Press on any article to download it:
+Below you can find the most relevant articles related to FluxTracer:
 
 M. J. Blanco, M. Constantinou, C. Corsi, V. Grigoriev, K. Milidonis, C. Panagiotou, C. N. Papanicolas, J. Pye, E. Votyakov, “FluxTracer-A Ray Tracer Post-Processor to Assist in the Design and Optimization of Solar Concentrators and Receivers”, Journal of Solar Energy Engineering, vol. 141, no. 2, pp. 021015, 2018.
 
