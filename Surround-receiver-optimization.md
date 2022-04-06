@@ -55,7 +55,9 @@ These can be set-up in FluxTracer using the Cylindrical Receiver functionality a
 Figure 5: Setting-up FluxTracer 
 
 The cylindrical receiver functionality command line is shown below.
+
 `<CylindricalReceiver center="0., 95., 0." dMin="0.1" dMax="15." dDivs="100" hMin="0." hMax="15." hDivs="200" output="CylindricalReceiver.csv"/>`
+
 The coordinates of the focal point of the optical system of the plant to be provide to FluxTracer is usually located along the center axis of the receiver and are set here as the center parameter. These coordinates should be identical to the coordinates of the focal point defined in the ray-tracing software. For this example, FluxTracer will perform calculations for cylinder diameters from 0.1m to 15m and for cylinder heights ranging from 0 to 15m. For this functionality, the output file is a .csv file.
 
 # POST-PROCESSING
@@ -70,6 +72,38 @@ where Cref is the cost per receiver reference area to account for receiver insta
 ![image](https://user-images.githubusercontent.com/37624824/161912577-3713ed22-bb4b-4f40-80d7-fa86a15372c5.png)
 
 which is directly proportional to the electricity price. Here, η(A) denotes the interception as a function of the receiver area.
+
+![image](https://user-images.githubusercontent.com/37624824/161912711-072917ed-5455-4e9e-8eaf-c725cb493c62.png)
+
+Figure 6. Interception of the ASTRI reference plant receiver as a function of diameter and height.
+
+Figure 7 shows a plot of the normalized price of electricity function with regards to the receiver area, based on Equation (2). FluxTracer calculates the global minimum of this function and then finds the corresponding receiver area which for the given heliostat field is the optimum. The dashed horizontal line in the figure corresponds to the minimum of the function, and its intersection (black dot) with the first vertical line corresponds to the optimum receiver area calculated by FluxTracer (FTOpt.), i.e. 210.70m2. For comparison, the point that corresponds to the actual receiver area of the ASTRI reference field is also shown on the plot as a second black dot (ASTRI ref.) It is clear that although there is a global minimum in the function, it is very shallow, and in reality reducing the electricity price substantially is not an easy task since, if the area of receiver is in the range from 150 to 300m2, the electricity price varies only by 1%.
+
+![image](https://user-images.githubusercontent.com/37624824/161912794-c68fbc94-da1f-4537-9fd4-66e54a8c7163.png)
+
+Figure 7: (a) Normalized price of electricity as a function of area, (b) receiver's cost as a function of its area.
+
+In sequence, these two dots, i.e FTOpt. ans ASTRI ref., are then superimposed on the contour maps of Figures 7a and 7b. Having in mind the calculated optimum receiver area, FluxTracer positions the FTOpt. dot on the intersection point of the corresponding constant area white line and the blue line which corresponds to the maximal intersection percentage for the given receiver area. Then, from the intersection point the optimal combination of height H and diameter D is derived. In comparison with the actual ASTRI reference plant receiver size (ASTRI ref. dot), it can be seen that the calculated optimum receiver point FTOpt. differs from the actual ASTRI diameter-height combination, and it is clear that the actual receiver size implemented is slightly shifted towards a larger than required receiver geometry. In terms of cost, this corresponds to an overspend of nearly 0.8M$ as seen in Figure 7b, which shows a plot of the receiver cost as a function of the receiver area.
+
+![image](https://user-images.githubusercontent.com/37624824/161912833-7b749ddf-c123-4541-b995-6d9e692abd50.png)
+
+Figure 8: The maximal interception as a function of receiver area.
+
+A line plot of the interception percentage as a function of the receiver area is also shown in Figure 8, along with the two points of comparison, FTOpt. and ASTRI ref. For the given heliostat field, although the actual receiver of the ASTRI reference plant achieves a slightly higher interception (96.24%) in comparison to the interception calculated by FluxTracer (95.92%), the design is not optimal in terms of minimizing the normalized price of electricity function, leading to significant overspend due to the increased surface area of receiver. Finally, Table 1 shows details of the current optimal receiver sizing analysis in conjunction with the actual values implemented in the ASTRI reference plant.
+
+Table 1: Comparison of the actual ASTRI reference plant details to the ones calculated by FluxTracer.  
+
+![image](https://user-images.githubusercontent.com/37624824/161912912-d9a1f20b-6213-4763-aa4e-1a52e9fd67db.png)
+
+REFERENCES
+[1] Mehdi Aghaeimeybodi (CSIRO ), Andrew Beath (CSIRO), Brian Webby, Technoeconomic analysis of Solar Tower Reference plant, ASTRI technical report.
+
+
+
+
+
+
+
 
 
 
