@@ -2,6 +2,7 @@
 The test case under consideration, shown in Figure 1, consists of a Parabolic Trough having an aperture of 10m, total length of 8 m, the focal length is located at 6.0454798 m at the Y-axis with maximum rim angle at φmax =1/4*(π-2θs)=0.78307rad [1]. The sun source is modeled in Tonatiuh as a ‘’pill-box’’ shape with the sun half angle set to 4.65 mrad, while the irradiance is set to 1000W/m2. The sun position is set at an azimuth of a 0.0o and elevation of 90.0o, i.e. the sun rays are cast normal to the reflective surface of the trough. The virtual surface, is placed parallel to the ground and centered in the vertical axis, 8 meters above the focal line.
 
 ![image](https://user-images.githubusercontent.com/37624824/161379853-4720c595-dd43-4853-a931-bc81f039dc9a.png)
+
 Figure 1. Overview of the parabolic trough as simulated in Tonatiuh, Aperture 10m, focal length at 6.0454798 m, Virtual Roof at 8 m  
 
 Note: Please request all the relevant files mentioned in this tutorial from k.milidonis@cyi.ac.cy
