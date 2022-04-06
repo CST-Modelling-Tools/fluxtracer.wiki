@@ -47,8 +47,6 @@ where r is the distance from the focal point, ϕ is the deviation angle from the
 
 ![image](https://user-images.githubusercontent.com/37624824/161379982-dc3625e7-3e4d-43f3-90bb-bbeb4c4d9382.png)
 
-![image](https://user-images.githubusercontent.com/37624824/161379951-4be1487b-1aed-421b-9cfe-d3351b339010.png)
-
 The above equation can be particularized for a given length of the cross-section of the parabolic trough reflector and a given focal length. To compare with FluxTracer, the parabolic trough geometry was particularized for a length of the cross-section of the parabolic trough reflector of 8 m and a focal length of 6.045 m. Figure 5 shows the comparison between the results obtained by FluxTracer and the analytical solution. As Figure 5 shows this approximation is indeed very accurate.
 
 ![image](https://user-images.githubusercontent.com/37624824/161380151-63800247-3ae7-4652-b14b-887f33351901.png)
