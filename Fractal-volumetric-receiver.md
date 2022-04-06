@@ -39,6 +39,8 @@ The .vtk file can be then processed in Paraview for visualizing the results. The
 
 ![image](https://user-images.githubusercontent.com/37624824/161918047-78e1d89b-8de3-43ca-8351-6e84019d4e4c.png)
 
+![image](https://user-images.githubusercontent.com/37624824/161918634-598b25ad-303c-4a14-b66b-c8244d90a883.png)
+
 ![image](https://user-images.githubusercontent.com/37624824/161918150-a2546221-fb3e-4f05-a277-8ed210e6cf5a.png)
 
 ![image](https://user-images.githubusercontent.com/37624824/161918228-f06b2add-e622-4b84-9643-1f5611c05ee1.png)
