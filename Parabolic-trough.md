@@ -4,6 +4,8 @@ The test case under consideration, shown in Figure 1, consists of a Parabolic Tr
 ![image](https://user-images.githubusercontent.com/37624824/161379853-4720c595-dd43-4853-a931-bc81f039dc9a.png)
 Figure 1. Overview of the parabolic trough as simulated in Tonatiuh, Aperture 10m, focal length at 6.0454798 m, Virtual Roof at 8 m  
 
+Note: Please request all the relevant files mentioned in this tutorial from k.milidonis@cyi.ac.cy
+
 # FLUXTRACER SETUP
 For this particular test case, we will use the voxel traversal and line analysis functionalities. As per Figure 2, set-up the input ray path, the output results path and select the voxel traversal and point analysis functionalities. This can be done by copying the relevant command lines from the list of available functionalities (lines 15-33). The corresponding command lines have to be pasted after the Rays folder line (line 4) as shown below. For this example, the voxel traversal functionality is pasted in line 6 while the line analysis functionality is pasted in line 7.
 
