@@ -5,6 +5,9 @@ A more sophisticated application of the radiant density analysis functionality i
 
 Figure 1: Screen shot of the iStore receiver cavity as imported in Tonatiuh
 
+Note: Please request all the relevant files mentioned in this tutorial from k.milidonis@cyi.ac.cy
+
+
 # DESIGN OF THE iStore RECEIVER and TONATIUH SIMULATIONS
 To carry out the analysis, the geometry of the cavity of the iStore receiver, which is relatively complex, was modelled and imported as a 3D CAD (Computer Aided Design) object into Tonatiuh. The optical behaviour of the surfaces of the cavity was modelled as "Specular Rough Standard Material" using a reflectivity of 30% and sigma slope of 45 degrees. Figure 1 shows the iStore cavity receiver and the heliostat field of the CSP-DSW facility being modelled and simulated in Tonatiuh. The instant of time simulated was the summer solstice at noon. Over 6 billion rays where cast from the sun; of these, 314.6 million reached the region of interest. This region was defined as a cube of 2 m × 2 m × 2 m and centred at the focal point of the heliostat field, placed 13.834 m above the ground. This region was voxelized into 125 million cubic voxels (500 × 500 × 500). All the rays intersected by the walls of the cavity, including the secondary rays associated to the reflections in the interior of the cavity, where post processed in FluxTracer.  
 
