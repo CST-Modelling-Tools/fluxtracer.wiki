@@ -29,6 +29,9 @@
 * [Fractal volumetric receiver](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Fractal-volumetric-receiver)
 * [Surround receiver optimization](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Surround-receiver-optimization)
 
+**Publications**
+* [Relevant papers](https://github.com/CST-Modelling-Tools/fluxtracer/wiki/Papers)
+
 
 
 
