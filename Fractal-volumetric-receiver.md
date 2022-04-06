@@ -31,14 +31,24 @@ The voxel traversal functionality is set as follows in FluxTracer:
 This means that a rectangular box of (X,Y,Z)=(0.2x0.2x0.02259)m will be created around the receiver and will be discretized using 500 voxels in each direction. Running FluxTracer will create a .vtk file which is then post-processed in Paraview.
 
 # POST-PROCESSING
-The .vtk file can be then processed in Paraview for visualizing the results. The video below illustrates some post-processing results showing how the radiant energy is distributed within the receiver and how the light penetrates within the cavities of the receiver.
+The .vtk file can be then processed in Paraview for visualizing the results. The images below illustrate some post-processing results showing how the radiant energy is distributed within the receiver and how the light penetrates within the cavities of the receiver.
 
+![image](https://user-images.githubusercontent.com/37624824/161917869-720d1c40-feb9-4ecf-a946-3e22c976e92d.png)
+
+![image](https://user-images.githubusercontent.com/37624824/161918011-d53f3a03-401a-430b-ba1b-174d5e22caa6.png)
+
+![image](https://user-images.githubusercontent.com/37624824/161918047-78e1d89b-8de3-43ca-8351-6e84019d4e4c.png)
+
+![image](https://user-images.githubusercontent.com/37624824/161918150-a2546221-fb3e-4f05-a277-8ed210e6cf5a.png)
+
+![image](https://user-images.githubusercontent.com/37624824/161918228-f06b2add-e622-4b84-9643-1f5611c05ee1.png)
+
+![image](https://user-images.githubusercontent.com/37624824/161918346-2afc847e-3f6d-4573-a66e-4927ea227949.png)
 
 
 
 References
-[1] S. Luque, G. Menéndez, M. Roccabruna, J. González-Aguilar, L. Crema, and M. Romero. Exploiting volumetric effects in novel additively manufactured open solar receivers.
-Solar Energy, 174:342 – 351, 2018. ISSN2580038-092X. doi: https://doi.org/10.1016/j.solener.2018.09.030. 
+[1] S. Luque, G. Menéndez, M. Roccabruna, J. González-Aguilar, L. Crema, and M. Romero. Exploiting volumetric effects in novel additively manufactured open solar receivers. Solar Energy, 174:342 – 351, 2018. ISSN2580038-092X. doi: https://doi.org/10.1016/j.solener.2018.09.030. 
 
 
 
